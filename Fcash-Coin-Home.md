@@ -25,8 +25,8 @@ gen=0
 ```
 
 
-CPU miner 
+CPU miner  fcash-cpuminer 
 ------------
 https://github.com/fcash-project/fcash-cpuminer
 
-[fcash-cpuminer   project](https://github.com/fcash-project/fcash-cpuminer)
+ 
