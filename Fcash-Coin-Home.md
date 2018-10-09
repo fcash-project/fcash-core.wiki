@@ -27,4 +27,5 @@ gen=0
 
 CPU miner 
 ------------
-[fcash-cpuminer   project  https://github.com/fcash-project/fcash-cpuminer](https://github.com/fcash-project/fcash-cpuminer)
+https://github.com/fcash-project/fcash-cpuminer
+[fcash-cpuminer   project](https://github.com/fcash-project/fcash-cpuminer)
