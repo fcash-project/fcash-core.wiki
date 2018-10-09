@@ -9,7 +9,9 @@ Minerd Fcash Coin
 
 fcash.conf 
 ------------
+```sh
 vi .fcash/fcash.conf 
+```
 
 ```sh
 rpcuser=fcashuser
@@ -21,3 +23,8 @@ listen=1
 # daemon=1
 gen=0
 ```
+
+
+CPU miner 
+------------
+[fcash-cpuminer   project](https://github.com/fcash-project/fcash-cpuminer)
